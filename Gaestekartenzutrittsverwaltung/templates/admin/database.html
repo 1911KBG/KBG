@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenbankverwaltung - Gästekarten Zutrittskontrolle</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        :root {
+            --primary: #007bff;
+            --primary-dark: #0056b3;
+            --primary-light: #e6f2ff;
+            --success: #28a745;
+            --success-light: #e6f7ed;
+            --danger: #dc3545;
+            --danger-light: #f9ebec;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --orange: #fd7e14;
+            --orange-light: #ffe8d0;
+            --gray: #6c757d;
+            --light-gray: #e9ecef;
+            --info: #17a2b8;
+            --info-light: #e3f4f6;
+            --warning: #ffc107;
+            --warning-light: #fff3cd;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--dark), #1a1e21);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .header-title h1 {
+            font-size: 24px;
+            color: var(--primary-dark);
+            margin: 0;
+        }
+        
+        .header-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+        }
+        
+        .btn-secondary {
+            background-color: var(--light-gray);
+            color: var(--dark);
+        }
+        
+        .btn-secondary:hover {
+            background-color: #dae0e5;
+        }
+        
+        .btn-danger {
+            background-color: var(--danger);
+            color: white;
+        }
+        
+        .btn-danger:hover {
+            background-color: #c82333;
+        }
+        
+        .btn-success {
+            background-color: var(--success);
+            color: white;
+        }
+        
+        .btn-success:hover {
+            background-color: #218838;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+        }
+        
+        .btn-info {
+            background-color: var(--info);
+            color: white;
+        }
+        
+        .btn-info:hover {
+            background-color: #138496;
+        }
+        
+        .btn-warning {
+            background-color: var(--orange);
+            color: white;
+        }
+        
+        .btn-warning:hover {
+            background-color: #e76b00;
+        }
+        
+        .flash-messages {
+            margin-bottom: 20px;
+        }
+        
+        .alert {
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            font-weight: 500;
+        }
+        
+        .alert-success {
+            background-color: var(--success-light);
+            color: var(--success);
+            border: 1px solid #c3e6cb;
+        }
+        
+        .alert-danger {
+            background-color: var(--danger-light);
+            color: var(--danger);
+            border: 1px solid #f5c6cb;
+        }
+        
+        .alert-info {
+            background-color: var(--info-light);
+            color: var(--info);
+            border: 1px solid #bee5eb;
+        }
+        
+        .alert-warning {
+            background-color: var(--warning-light);
+            color: #856404;
+            border: 1px solid #ffeeba;
+        }
+        
+        .container {
+            margin-bottom: 30px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+        
+        .card-header {
+            padding: 15px 20px;
+            font-weight: 600;
+            font-size: 18px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .card-header-primary {
+            background: linear-gradient(135deg, var(--primary-light), #d1e6ff);
+            color: var(--primary-dark);
+        }
+        
+        .card-header-success {
+            background: linear-gradient(135deg, var(--success-light), #d1ffd1);
+            color: var(--success);
+        }
+        
+        .card-header-danger {
+            background: linear-gradient(135deg, var(--danger-light), #ffd1d1);
+            color: var(--danger);
+        }
+        
+        .card-header-info {
+            background: linear-gradient(135deg, var(--info-light), #d1f2ff);
+            color: var(--info);
+        }
+        
+        .card-header-warning {
+            background: linear-gradient(135deg, #ffe8d0, #ffd1a3);
+            color: #d86300;
+        }
+        
+        .card-body {
+            padding: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+        
+        .form-text {
+            display: block;
+            margin-top: 5px;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        .form-control:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+            outline: none;
+        }
+        
+        .form-check {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        
+        .form-check-input {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+        
+        .form-check-label {
+            font-weight: normal;
+            cursor: pointer;
+        }
+        
+        .stats-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        
+        .stats-box {
+            flex: 1;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .stats-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .stats-value {
+            font-size: 24px;
+            font-weight: 700;
+        }
+        
+        .file-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .file-item {
+            padding: 10px 15px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            transition: background-color 0.2s;
+        }
+        
+        .file-item:last-child {
+            border-bottom: none;
+        }
+        
+        .file-item:hover {
+            background-color: var(--primary-light);
+        }
+        
+        .file-item a {
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex: 1;
+        }
+        
+        .file-item a:hover {
+            text-decoration: underline;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .quick-link {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            color: var(--dark);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .quick-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+        
+        .quick-link i {
+            color: var(--primary);
+        }
+        
+        .quick-link.primary i {
+            color: var(--primary);
+        }
+        
+        .quick-link.success i {
+            color: var(--success);
+        }
+        
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-title">
+            <i class="fas fa-database fa-2x" style="color: var(--primary);"></i>
+            <h1>Datenbankverwaltung: Gästekarten Zutrittskontrolle</h1>
+        </div>
+        <div class="header-actions">
+            <a href="{{ url_for('admin.dashboard') }}" class="btn btn-secondary">
+                <i class="fas fa-cogs"></i> Einstellungen
+            </a>
+            <a href="/" class="btn btn-secondary">
+                <i class="fas fa-home"></i> Hauptseite
+            </a>
+            <a href="{{ url_for('admin.logout') }}" class="btn btn-danger">
+                <i class="fas fa-sign-out-alt"></i> Abmelden
+            </a>
+        </div>
+    </div>
+    
+    <div class="flash-messages">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% for category, message in messages %}
+                <div class="alert alert-{{ category }}">
+                    {{ message|safe }}
+                </div>
+            {% endfor %}
+        {% endwith %}
+    </div>
+    
+    <div class="container">
+        <div class="card">
+            <div class="card-header card-header-info">
+                <i class="fas fa-chart-bar"></i> Datenbankstatistik
+            </div>
+            <div class="card-body">
+                <div class="stats-container">
+                    <div class="stats-box alert-info">
+                        <div class="stats-title">Thermendatenbank (DB1)</div>
+                        <div class="stats-value">{{ db1_count }}</div>
+                        <div>Gespeicherte Einträge</div>
+                    </div>
+                    <div class="stats-box alert-info">
+                        <div class="stats-title">Zweiteintrittsdatenbank (DB2)</div>
+                        <div class="stats-value">{{ db2_count }}</div>
+                        <div>Gespeicherte Einträge</div>
+                    </div>
+                </div>
+                
+                {% if db_stats %}
+                <div style="margin-top: 20px;">
+                    <div class="stats-container">
+                        <div class="stats-box" style="background-color: var(--success-light); color: var(--success);">
+                            <div class="stats-title">Heutige Eintritte (DB1)</div>
+                            <div class="stats-value">{{ db_stats.today_db1 }}</div>
+                        </div>
+                        <div class="stats-box" style="background-color: var(--primary-light); color: var(--primary-dark);">
+                            <div class="stats-title">Heutige Zweiteintritte (DB2)</div>
+                            <div class="stats-value">{{ db_stats.today_db2 }}</div>
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 10px;">
+                        <a href="{{ url_for('admin.show_statistics') }}" class="btn btn-info">
+                            <i class="fas fa-chart-line"></i> Detaillierte Statistiken anzeigen
+                        </a>
+                    </div>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        
+        <!-- Erweiterter Excel-Export -->
+        <div class="card">
+            <div class="card-header card-header-success">
+                <i class="fas fa-file-excel"></i> Erweiterter Export nach Excel
+            </div>
+            <div class="card-body">
+                <form action="{{ url_for('admin.export_excel') }}" method="post">
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label class="form-label" for="db_choice">Datenbank auswählen:</label>
+                            <select class="form-control" id="db_choice" name="db_choice">
+                                <option value="both">Beide Datenbanken</option>
+                                <option value="1">Nur Thermendatenbank (DB1)</option>
+                                <option value="2">Nur Zweiteintrittsdatenbank (DB2)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="limit">Maximale Anzahl Datensätze:</label>
+                            <input type="number" class="form-control" id="limit" name="limit" placeholder="Leer = alle Datensätze">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="date_from">Von Datum:</label>
+                            <input type="date" class="form-control" id="date_from" name="date_from">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="date_to">Bis Datum:</label>
+                            <input type="date" class="form-control" id="date_to" name="date_to">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="order_by">Sortieren nach:</label>
+                            <select class="form-control" id="order_by" name="order_by">
+                                <option value="timestamp">Zeitstempel</option>
+                                <option value="id">ID</option>
+                                <option value="number">Nummer</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="order_dir">Sortierreihenfolge:</label>
+                            <select class="form-control" id="order_dir" name="order_dir">
+                                <option value="DESC">Absteigend (neueste zuerst)</option>
+                                <option value="ASC">Aufsteigend (älteste zuerst)</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-success">
+                        <i class="fas fa-download"></i> Export starten
+                    </button>
+                </form>
+                
+                {% if excel_files %}
+                <div style="margin-top: 20px;">
+                    <h4>Vorhandene Exporte:</h4>
+                    <ul class="file-list">
+                        {% for file in excel_files %}
+                        <li class="file-item">
+                            <a href="{{ url_for('admin.download_excel', filename=file) }}">
+                                <i class="fas fa-file-excel"></i> {{ file }}
+                            </a>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        
+        <div class="grid-2">
+            <!-- Datenbank-Vergleich -->
+            <div class="card">
+                <div class="card-header card-header-primary">
+                    <i class="fas fa-balance-scale"></i> Datenbank-Vergleich
+                </div>
+                <div class="card-body">
+                    <p>Vergleichen Sie die Anzahl der Einträge in der Datenbank mit einer Excel-Exportdatei.</p>
+                    
+                    <form action="{{ url_for('admin.compare_counts') }}" method="post">
+                        <div class="form-group">
+                            <label class="form-label" for="excel_file_1">Excel-Datei für Thermendatenbank (DB1):</label>
+                            <select class="form-control" id="excel_file_1" name="excel_file_1">
+                                <option value="">-- Bitte auswählen --</option>
+                                {% for file in excel_files %}
+                                    {% if 'thermen' in file or 'numbers_export' in file %}
+                                    <option value="{{ file }}">{{ file }}</option>
+                                    {% endif %}
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="excel_file_2">Excel-Datei für Zweiteintrittsdatenbank (DB2):</label>
+                            <select class="form-control" id="excel_file_2" name="excel_file_2">
+                                <option value="">-- Bitte auswählen --</option>
+                                {% for file in excel_files %}
+                                    {% if 'zweiteintritt' in file or 'numbers2_export' in file %}
+                                    <option value="{{ file }}">{{ file }}</option>
+                                    {% endif %}
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-check-double"></i> Vergleich starten
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Backup-Verwaltung -->
+            <div class="card">
+                <div class="card-header card-header-info">
+                    <i class="fas fa-save"></i> Datenbank-Backup
+                </div>
+                <div class="card-body">
+                    <form action="{{ url_for('admin.backup_db_route') }}" method="post">
+                        <div class="form-group">
+                            <label class="form-label" for="backup_db_choice">Datenbank auswählen:</label>
+                            <select class="form-control" id="backup_db_choice" name="backup_db_choice">
+                                <option value="both">Beide Datenbanken</option>
+                                <option value="1">Nur Thermendatenbank (DB1)</option>
+                                <option value="2">Nur Zweiteintrittsdatenbank (DB2)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-info">
+                            <i class="fas fa-save"></i> Backup erstellen
+                        </button>
+                    </form>
+                    
+                    {% if backups %}
+                    <div style="margin-top: 20px;">
+                        <h4>Vorhandene Backups:</h4>
+                        <ul class="file-list">
+                            {% for backup, creation_date, size in backups %}
+                            <li class="file-item">
+                                <a href="{{ url_for('admin.download_backup', filename=backup) }}">
+                                    <i class="fas fa-file-archive"></i> {{ backup }}
+                                </a>
+                                <div style="margin-left: 30px; font-size: 12px; color: var(--gray);">
+                                    Erstellt: {{ creation_date }} | Größe: {{ size }}
+                                </div>
+                            </li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+        
+        <div class="grid-2">
+            <!-- Backup-Wiederherstellung -->
+            <div class="card">
+                <div class="card-header card-header-warning">
+                    <i class="fas fa-undo"></i> Backup wiederherstellen
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-warning">
+                        <i class="fas fa-exclamation-triangle"></i> Warnung: Das Wiederherstellen eines Backups überschreibt die aktuelle Datenbank!
+                    </div>
+                    
+                    <form action="{{ url_for('admin.restore_backup') }}" method="post">
+                        <div class="form-group">
+                            <label class="form-label" for="backup_file">Backup-Datei auswählen:</label>
+                            <select class="form-control" id="backup_file" name="backup_file">
+                                <option value="">-- Bitte auswählen --</option>
+                                {% for backup, creation_date, size in backups %}
+                                <option value="{{ backup }}">{{ backup }} ({{ creation_date }})</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="db_target">Zieldatenbank:</label>
+                            <select class="form-control" id="db_target" name="db_target">
+                                <option value="1">Thermendatenbank (DB1)</option>
+                                <option value="2">Zweiteintrittsdatenbank (DB2)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-check" style="margin-bottom: 20px;">
+                            <input class="form-check-input" type="checkbox" id="confirm_restore" name="confirm_restore">
+                            <label class="form-check-label" for="confirm_restore">
+                                Ich bestätige, dass ich die aktuelle Datenbank überschreiben möchte
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-warning">
+                            <i class="fas fa-undo"></i> Backup wiederherstellen
+                        </button>
+                    </form>
+                </div>
+            </div>
+        
+            <!-- Erweitertes Datenbankbereinigen -->
+            <div class="card">
+                <div class="card-header card-header-danger">
+                    <i class="fas fa-trash-alt"></i> Datenbankbereinigung
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-danger">
+                        <i class="fas fa-exclamation-triangle"></i> Warnung: Gelöschte Einträge können nicht wiederhergestellt werden!
+                    </div>
+                    
+                    <form action="{{ url_for('admin.cleanup_db_route') }}" method="post">
+                        <div class="grid-2">
+                            <div class="form-group">
+                                <label class="form-label" for="cleanup_db_choice">Datenbank auswählen:</label>
+                                <select class="form-control" id="cleanup_db_choice" name="cleanup_db_choice">
+                                    <option value="both">Beide Datenbanken</option>
+                                    <option value="1">Nur Thermendatenbank (DB1)</option>
+                                    <option value="2">Nur Zweiteintrittsdatenbank (DB2)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="older_than">Nur Einträge löschen, die älter sind als:</label>
+                                <input type="date" class="form-control" id="older_than" name="older_than">
+                                <small class="form-text">Leer lassen, um alle Einträge zu löschen</small>
+                            </div>
+                        </div>
+                        
+                        <div class="form-check" style="margin-bottom: 20px;">
+                            <input class="form-check-input" type="checkbox" id="confirm_cleanup" name="confirm_cleanup">
+                            <label class="form-check-label" for="confirm_cleanup">
+                                Ich bestätige, dass ich die ausgewählten Einträge unwiderruflich löschen möchte
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-danger">
+                            <i class="fas fa-trash-alt"></i> Bereinigung starten
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Zusätzliche Aktionskarten -->
+        <div class="card">
+            <div class="card-header card-header-primary">
+                <i class="fas fa-tools"></i> Weitere Aktionen
+            </div>
+            <div class="card-body">
+                <div class="grid-2">
+                    <a href="{{ url_for('admin.search_entries') }}" class="quick-link primary">
+                        <i class="fas fa-search fa-2x"></i>
+                        <span>Datenbanksuche</span>
+                        <small>Nach Einträgen in den Datenbanken suchen</small>
+                    </a>
+                    
+                    <a href="{{ url_for('admin.show_statistics') }}" class="quick-link primary">
+                        <i class="fas fa-chart-bar fa-2x"></i>
+                        <span>Detaillierte Statistiken</span>
+                        <small>Auswertungen und Trends anzeigen</small>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

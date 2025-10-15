@@ -1,0 +1,896 @@
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-08 12:01:03,912] INFO in app: Neue Nummer in DB1 gespeichert: ggg
+INFO:app:Neue Nummer in DB1 gespeichert: ggg
+[2025-04-08 13:07:01,934] INFO in app: Neue Nummer in DB1 gespeichert: chris
+INFO:app:Neue Nummer in DB1 gespeichert: chris
+[2025-04-08 13:07:05,761] WARNING in app: Duplikat in DB1 versucht: chris
+WARNING:app:Duplikat in DB1 versucht: chris
+[2025-04-08 13:07:18,792] INFO in app: Neue Nummer in DB2 gespeichert: chris
+INFO:app:Neue Nummer in DB2 gespeichert: chris
+[2025-04-08 13:07:27,560] WARNING in app: Duplikat in DB2 versucht: chris
+WARNING:app:Duplikat in DB2 versucht: chris
+[2025-04-08 15:43:30,627] INFO in app: Neue Nummer in DB1 gespeichert: dfg
+INFO:app:Neue Nummer in DB1 gespeichert: dfg
+[2025-04-08 16:13:36,449] INFO in app: Neue Nummer in DB1 gespeichert: schild
+INFO:app:Neue Nummer in DB1 gespeichert: schild
+[2025-04-08 16:13:43,895] WARNING in app: Duplikat in DB1 versucht: schild
+WARNING:app:Duplikat in DB1 versucht: schild
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-09 16:26:08,570] INFO in app: Neue Nummer in DB1 gespeichert: 999
+INFO:app:Neue Nummer in DB1 gespeichert: 999
+[2025-04-09 16:27:00,201] INFO in app: Neue Nummer in DB1 gespeichert: a
+INFO:app:Neue Nummer in DB1 gespeichert: a
+[2025-04-09 16:27:10,094] INFO in app: Neue Nummer in DB2 gespeichert: a
+INFO:app:Neue Nummer in DB2 gespeichert: a
+[2025-04-09 16:27:19,400] INFO in app: Neue Nummer in DB1 gespeichert: 12121212121212121212
+INFO:app:Neue Nummer in DB1 gespeichert: 12121212121212121212
+[2025-04-09 16:27:25,173] INFO in app: Neue Nummer in DB1 gespeichert: 2222222222222222222222222222222222222222
+INFO:app:Neue Nummer in DB1 gespeichert: 2222222222222222222222222222222222222222
+[2025-04-09 16:51:43,030] INFO in app: Neue Nummer in DB1 gespeichert: 2
+INFO:app:Neue Nummer in DB1 gespeichert: 2
+[2025-04-09 16:51:50,758] INFO in app: Neue Nummer in DB1 gespeichert: m,.m,.m.,m,
+INFO:app:Neue Nummer in DB1 gespeichert: m,.m,.m.,m,
+[2025-04-09 16:52:12,814] INFO in app: Neue Nummer in DB1 gespeichert: ff
+INFO:app:Neue Nummer in DB1 gespeichert: ff
+[2025-04-09 16:52:55,341] WARNING in app: Duplikat in DB1 versucht: ggg
+WARNING:app:Duplikat in DB1 versucht: ggg
+[2025-04-09 16:53:01,453] INFO in app: Neue Nummer in DB1 gespeichert: gggg
+INFO:app:Neue Nummer in DB1 gespeichert: gggg
+[2025-04-09 16:58:16,399] INFO in app: Neue Nummer in DB1 gespeichert: test
+INFO:app:Neue Nummer in DB1 gespeichert: test
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-09 17:40:55,224] WARNING in app: Ungültige Eingabe: 09825230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+WARNING:app:Ungültige Eingabe: 09825230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+[2025-04-09 17:41:04,849] INFO in app: Neue Nummer in DB1 gespeichert: 230018995792760 (Original: 7709825230018995792760)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018995792760 (Original: 7709825230018995792760)
+[2025-04-09 17:41:27,632] WARNING in app: Duplikat in DB1 versucht: 230018995792760 (Original: 1212125230018995792760)
+WARNING:app:Duplikat in DB1 versucht: 230018995792760 (Original: 1212125230018995792760)
+[2025-04-09 17:47:42,645] WARNING in app: Ungültige Eingabe: 55555230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+WARNING:app:Ungültige Eingabe: 55555230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+[2025-04-09 17:47:51,504] WARNING in app: Duplikat in DB1 versucht: 230018995792760 (Original: 5555555230018995792760)
+WARNING:app:Duplikat in DB1 versucht: 230018995792760 (Original: 5555555230018995792760)
+[2025-04-09 17:48:22,759] INFO in app: Neue Nummer in DB1 gespeichert: 230018995792860 (Original: 1111125230018995792860)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018995792860 (Original: 1111125230018995792860)
+[2025-04-09 17:48:42,784] WARNING in app: Ungültiger Barcode: 1110125230018995792660 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+WARNING:app:Ungültiger Barcode: 1110125230018995792660 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+[2025-04-09 17:49:02,535] WARNING in app: Ungültige Eingabe: 11104230018995792840 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+WARNING:app:Ungültige Eingabe: 11104230018995792840 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+[2025-04-09 17:49:17,241] INFO in app: Neue Nummer in DB1 gespeichert: 230018995792840 (Original: 1110425230018995792840)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018995792840 (Original: 1110425230018995792840)
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-09 21:49:15,755] WARNING in app: Ungültiger Barcode: 1111127230018795792830 - Keine Berechtigung für Kategorie 30
+WARNING:app:Ungültiger Barcode: 1111127230018795792830 - Keine Berechtigung für Kategorie 30
+[2025-04-09 22:02:20,401] WARNING in app: Ungültige Eingabe: 09825230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+WARNING:app:Ungültige Eingabe: 09825230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+[2025-04-09 22:02:35,924] INFO in app: Neue Nummer in DB1 gespeichert: 230018995792740 (Original: 1109825230018995792740)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018995792740 (Original: 1109825230018995792740)
+[2025-04-09 22:02:58,201] INFO in app: Neue Nummer in DB2 gespeichert: 230018995792740 (Original: 1109825230018995792740)
+INFO:app:Neue Nummer in DB2 gespeichert: 230018995792740 (Original: 1109825230018995792740)
+Error: Bad object name 'app'
+
+Usage:
+
+    __main__.py [OPTS] MODULE:OBJECT
+
+Standard options:
+
+    --help
+        Show this information.
+
+    --call
+        Call the given object to get the WSGI application.
+
+    --host=ADDR
+        Hostname or IP address on which to listen, default is '0.0.0.0',
+        which means "all IP addresses on this host".
+
+        Note: May not be used together with --listen
+
+    --port=PORT
+        TCP port on which to listen, default is '8080'
+
+        Note: May not be used together with --listen
+
+    --listen=ip:port
+        Tell waitress to listen on an ip port combination.
+
+        Example:
+
+            --listen=127.0.0.1:8080
+            --listen=[::1]:8080
+            --listen=*:8080
+
+        This option may be used multiple times to listen on multiple sockets.
+        A wildcard for the hostname is also supported and will bind to both
+        IPv4/IPv6 depending on whether they are enabled or disabled.
+
+    --[no-]ipv4
+        Toggle on/off IPv4 support.
+
+        Example:
+
+            --no-ipv4
+
+        This will disable IPv4 socket support. This affects wildcard matching
+        when generating the list of sockets.
+
+    --[no-]ipv6
+        Toggle on/off IPv6 support.
+
+        Example:
+
+            --no-ipv6
+
+        This will turn on IPv6 socket support. This affects wildcard matching
+        when generating a list of sockets.
+
+    --unix-socket=PATH
+        Path of Unix socket. If a socket path is specified, a Unix domain
+        socket is made instead of the usual inet domain socket.
+
+        Not available on Windows.
+
+    --unix-socket-perms=PERMS
+        Octal permissions to use for the Unix domain socket, default is
+        '600'.
+
+    --url-scheme=STR
+        Default wsgi.url_scheme value, default is 'http'.
+
+   --url-prefix=STR
+        The ``SCRIPT_NAME`` WSGI environment value.  Setting this to anything
+        except the empty string will cause the WSGI ``SCRIPT_NAME`` value to be
+        the value passed minus any trailing slashes you add, and it will cause
+        the ``PATH_INFO`` of any request which is prefixed with this value to
+        be stripped of the prefix.  Default is the empty string.
+
+    --ident=STR
+        Server identity used in the 'Server' header in responses. Default
+        is 'waitress'.
+
+Tuning options:
+
+    --threads=INT
+        Number of threads used to process application logic, default is 4.
+
+    --backlog=INT
+        Connection backlog for the server. Default is 1024.
+
+    --recv-bytes=INT
+        Number of bytes to request when calling socket.recv(). Default is
+        8192.
+
+    --send-bytes=INT
+        Number of bytes to send to socket.send(). Default is 18000.
+        Multiples of 9000 should avoid partly-filled TCP packets.
+
+    --outbuf-overflow=INT
+        A temporary file should be created if the pending output is larger
+        than this. Default is 1048576 (1MB).
+
+    --outbuf-high-watermark=INT
+        The app_iter will pause when pending output is larger than this value
+        and will resume once enough data is written to the socket to fall below
+        this threshold. Default is 16777216 (16MB).
+
+    --inbuf-overflow=INT
+        A temporary file should be created if the pending input is larger
+        than this. Default is 524288 (512KB).
+
+    --connection-limit=INT
+        Stop creating new channels if too many are already active.
+        Default is 100.
+
+    --cleanup-interval=INT
+        Minimum seconds between cleaning up inactive channels. Default
+        is 30. See '--channel-timeout'.
+
+    --channel-timeout=INT
+        Maximum number of seconds to leave inactive connections open.
+        Default is 120. 'Inactive' is defined as 'has received no data
+        from the client and has sent no data to the client'.
+
+    --[no-]log-socket-errors
+        Toggle whether premature client disconnect tracebacks ought to be
+        logged. On by default.
+
+    --max-request-header-size=INT
+        Maximum size of all request headers combined. Default is 262144
+        (256KB).
+
+    --max-request-body-size=INT
+        Maximum size of request body. Default is 1073741824 (1GB).
+
+    --[no-]expose-tracebacks
+        Toggle whether to expose tracebacks of unhandled exceptions to the
+        client. Off by default.
+
+    --asyncore-loop-timeout=INT
+        The timeout value in seconds passed to asyncore.loop(). Default is 1.
+
+    --asyncore-use-poll
+        The use_poll argument passed to ``asyncore.loop()``. Helps overcome
+        open file descriptors limit. Default is False.
+
+    --channel-request-lookahead=INT
+        Allows channels to stay readable and buffer more requests up to the
+        given maximum even if a request is already being processed. This allows
+        detecting if a client closed the connection while its request is being
+        processed. Default is 0.
+
+
+There was an exception (AttributeError) importing your module.
+
+It had these arguments: 
+1. module 'app' has no attribute 'app'
+
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000
+failed to locate pyvenv.cfg: Das System kann die angegebene Datei nicht finden.
+
+failed to locate pyvenv.cfg: Das System kann die angegebene Datei nicht finden.
+
+failed to locate pyvenv.cfg: Das System kann die angegebene Datei nicht finden.
+
+failed to locate pyvenv.cfg: Das System kann die angegebene Datei nicht finden.
+
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-10 12:16:36,604] WARNING in app: Ungültige Eingabe: test - Ungültige Länge. Erwartet: 22, Tatsächlich: 4
+WARNING:app:Ungültige Eingabe: test - Ungültige Länge. Erwartet: 22, Tatsächlich: 4
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-10 14:42:48,965] WARNING in app: Ungültige Eingabe: 6767676767767676 - Ungültige Länge. Erwartet: 22, Tatsächlich: 16
+WARNING:app:Ungültige Eingabe: 6767676767767676 - Ungültige Länge. Erwartet: 22, Tatsächlich: 16
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-10 16:38:41,153] WARNING in app: Ungültiger Barcode: 0990325230018995821760 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+WARNING:app:Ungültiger Barcode: 0990325230018995821760 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+[2025-04-10 16:39:10,131] WARNING in app: Ungültige Eingabe: 009903252300189958217908 - Ungültige Länge. Erwartet: 22, Tatsächlich: 24
+WARNING:app:Ungültige Eingabe: 009903252300189958217908 - Ungültige Länge. Erwartet: 22, Tatsächlich: 24
+[2025-04-10 16:39:24,460] WARNING in app: Ungültige Eingabe: 009903252300189958217908 - Ungültige Länge. Erwartet: 22, Tatsächlich: 24
+WARNING:app:Ungültige Eingabe: 009903252300189958217908 - Ungültige Länge. Erwartet: 22, Tatsächlich: 24
+[2025-04-10 16:39:54,255] WARNING in app: Ungültiger Barcode: 0990325230018995821760 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+WARNING:app:Ungültiger Barcode: 0990325230018995821760 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+[2025-04-10 16:40:04,134] WARNING in app: Ungültiger Barcode: 0990325230018995821760 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+WARNING:app:Ungültiger Barcode: 0990325230018995821760 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+[2025-04-10 16:41:13,364] WARNING in app: Ungültiger Barcode: 0990325230018995821860 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+WARNING:app:Ungültiger Barcode: 0990325230018995821860 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+[2025-04-10 16:41:23,775] INFO in app: Neue Nummer in DB1 gespeichert: 230018995823860 (Original: 0990425230018995823860)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018995823860 (Original: 0990425230018995823860)
+[2025-04-10 16:41:33,392] INFO in app: Neue Nummer in DB1 gespeichert: 230018995823960 (Original: 0990425230018995823960)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018995823960 (Original: 0990425230018995823960)
+[2025-04-10 16:42:00,173] INFO in app: Neue Nummer in DB1 gespeichert: 230018993682560 (Original: 0892425230018993682560)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018993682560 (Original: 0892425230018993682560)
+[2025-04-10 16:42:05,105] WARNING in app: Duplikat in DB1 versucht: 230018993682560 (Original: 0892425230018993682560)
+WARNING:app:Duplikat in DB1 versucht: 230018993682560 (Original: 0892425230018993682560)
+[2025-04-10 16:42:12,183] WARNING in app: Duplikat in DB1 versucht: 230018993682560 (Original: 0892425230018993682560)
+WARNING:app:Duplikat in DB1 versucht: 230018993682560 (Original: 0892425230018993682560)
+[2025-04-10 16:42:19,951] INFO in app: Neue Nummer in DB1 gespeichert: 230018495813710 (Original: 0990525230018495813710)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018495813710 (Original: 0990525230018495813710)
+[2025-04-10 16:42:32,800] INFO in app: Neue Nummer in DB1 gespeichert: 230018495813810 (Original: 0990525230018495813810)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018495813810 (Original: 0990525230018495813810)
+[2025-04-10 16:42:40,237] INFO in app: Neue Nummer in DB1 gespeichert: 230018495813910 (Original: 0990525230018495813910)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018495813910 (Original: 0990525230018495813910)
+[2025-04-10 16:42:44,881] INFO in app: Neue Nummer in DB1 gespeichert: 230018495814010 (Original: 0990525230018495814010)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018495814010 (Original: 0990525230018495814010)
+[2025-04-10 16:42:49,327] WARNING in app: Ungültiger Barcode: 0990525230018495814130 - Keine Berechtigung für diese Kategorie bitte Meldeschein prüfen 30
+WARNING:app:Ungültiger Barcode: 0990525230018495814130 - Keine Berechtigung für diese Kategorie bitte Meldeschein prüfen 30
+[2025-04-10 16:42:52,294] WARNING in app: Ungültiger Barcode: 0990525230018495814130 - Keine Berechtigung für diese Kategorie bitte Meldeschein prüfen 30
+WARNING:app:Ungültiger Barcode: 0990525230018495814130 - Keine Berechtigung für diese Kategorie bitte Meldeschein prüfen 30
+[2025-04-10 16:43:16,023] INFO in app: Neue Nummer in DB1 gespeichert: 230004695757240 (Original: 0962925230004695757240)
+INFO:app:Neue Nummer in DB1 gespeichert: 230004695757240 (Original: 0962925230004695757240)
+[2025-04-10 16:43:21,594] INFO in app: Neue Nummer in DB1 gespeichert: 230004695757320 (Original: 0962925230004695757320)
+INFO:app:Neue Nummer in DB1 gespeichert: 230004695757320 (Original: 0962925230004695757320)
+[2025-04-10 16:43:28,729] WARNING in app: Ungültiger Barcode: 1000425230022696676410 - Mindestaufenthalt nicht erfüllt (3 Tage, benötigt: 4)
+WARNING:app:Ungültiger Barcode: 1000425230022696676410 - Mindestaufenthalt nicht erfüllt (3 Tage, benötigt: 4)
+[2025-04-10 16:43:39,039] WARNING in app: Ungültiger Barcode: 0860825230006495809710 - Gästekarte ist nicht gültig für heute. Gültigkeit: 27.03.2025 bis 03.04.2025
+WARNING:app:Ungültiger Barcode: 0860825230006495809710 - Gästekarte ist nicht gültig für heute. Gültigkeit: 27.03.2025 bis 03.04.2025
+[2025-04-10 16:43:44,827] WARNING in app: Ungültiger Barcode: 0860825230006495809810 - Gästekarte ist nicht gültig für heute. Gültigkeit: 27.03.2025 bis 03.04.2025
+WARNING:app:Ungültiger Barcode: 0860825230006495809810 - Gästekarte ist nicht gültig für heute. Gültigkeit: 27.03.2025 bis 03.04.2025
+[2025-04-10 16:43:52,329] WARNING in app: Ungültiger Barcode: 2560825230020095764910 - Gästekarte ist nicht gültig für heute. Gültigkeit: 13.09.2025 bis 20.09.2025
+WARNING:app:Ungültiger Barcode: 2560825230020095764910 - Gästekarte ist nicht gültig für heute. Gültigkeit: 13.09.2025 bis 20.09.2025
+[2025-04-10 16:43:59,286] WARNING in app: Ungültiger Barcode: 2560825230020095765010 - Gästekarte ist nicht gültig für heute. Gültigkeit: 13.09.2025 bis 20.09.2025
+WARNING:app:Ungültiger Barcode: 2560825230020095765010 - Gästekarte ist nicht gültig für heute. Gültigkeit: 13.09.2025 bis 20.09.2025
+[2025-04-10 16:44:40,468] WARNING in app: Ungültiger Barcode: 0971025230003195762400 - Keine Berechtigung für diese Kategorie bitte Meldeschein prüfen 00
+WARNING:app:Ungültiger Barcode: 0971025230003195762400 - Keine Berechtigung für diese Kategorie bitte Meldeschein prüfen 00
+[2025-04-10 16:52:39,200] WARNING in app: Duplikat in DB1 versucht: 230018993682560 (Original: 0892425230018993682560)
+WARNING:app:Duplikat in DB1 versucht: 230018993682560 (Original: 0892425230018993682560)
+[2025-04-10 16:52:46,968] INFO in app: Neue Nummer in DB1 gespeichert: 230018993682660 (Original: 0912225230018993682660)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018993682660 (Original: 0912225230018993682660)
+[2025-04-10 16:53:04,859] WARNING in app: Duplikat in DB1 versucht: 230018993682560 (Original: 0892425230018993682560)
+WARNING:app:Duplikat in DB1 versucht: 230018993682560 (Original: 0892425230018993682560)
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-10 17:14:48,710] INFO in app: Neue Nummer in DB2 gespeichert: 230018993682560 (Original: 0892425230018993682560)
+INFO:app:Neue Nummer in DB2 gespeichert: 230018993682560 (Original: 0892425230018993682560)
+[2025-04-10 17:15:00,405] WARNING in app: Duplikat in DB1 versucht: 230018993682660 (Original: 0912225230018993682660)
+WARNING:app:Duplikat in DB1 versucht: 230018993682660 (Original: 0912225230018993682660)
+[2025-04-10 17:15:13,191] WARNING in app: Ungültige Eingabe: 099042 - Ungültige Länge. Erwartet: 22, Tatsächlich: 6
+WARNING:app:Ungültige Eingabe: 099042 - Ungültige Länge. Erwartet: 22, Tatsächlich: 6
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-04-10 22:19:02,024] ERROR in app: Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+ERROR:app:Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+[2025-04-10 22:19:51,744] ERROR in app: Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+ERROR:app:Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+[2025-04-10 22:32:41,601] ERROR in app: Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+ERROR:app:Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+[2025-04-10 22:32:52,317] WARNING in app: Ungültige Eingabe: hj - Ungültige Länge. Erwartet: 22, Tatsächlich: 2
+WARNING:app:Ungültige Eingabe: hj - Ungültige Länge. Erwartet: 22, Tatsächlich: 2
+[2025-04-10 22:35:11,438] ERROR in app: Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+ERROR:app:Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+[2025-04-10 22:35:43,484] ERROR in app: Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+ERROR:app:Exception on /admin/ [GET]
+Traceback (most recent call last):
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 130, in decorated_function
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\admin.py", line 175, in dashboard
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Services\AVSMeldeschein\nummern_tracker\templates\admin\dashboard.html", line 289, in top-level template code
+    <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+    ^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Services\AVSMeldeschein\nummern_tracker\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'admin.database_management'. Did you mean 'admin.update_settings' instead?
+Error: Bad module 'app'
+
+Usage:
+
+    __main__.py [OPTS] MODULE:OBJECT
+
+Standard options:
+
+    --help
+        Show this information.
+
+    --call
+        Call the given object to get the WSGI application.
+
+    --host=ADDR
+        Hostname or IP address on which to listen, default is '0.0.0.0',
+        which means "all IP addresses on this host".
+
+        Note: May not be used together with --listen
+
+    --port=PORT
+        TCP port on which to listen, default is '8080'
+
+        Note: May not be used together with --listen
+
+    --listen=ip:port
+        Tell waitress to listen on an ip port combination.
+
+        Example:
+
+            --listen=127.0.0.1:8080
+            --listen=[::1]:8080
+            --listen=*:8080
+
+        This option may be used multiple times to listen on multiple sockets.
+        A wildcard for the hostname is also supported and will bind to both
+        IPv4/IPv6 depending on whether they are enabled or disabled.
+
+    --[no-]ipv4
+        Toggle on/off IPv4 support.
+
+        Example:
+
+            --no-ipv4
+
+        This will disable IPv4 socket support. This affects wildcard matching
+        when generating the list of sockets.
+
+    --[no-]ipv6
+        Toggle on/off IPv6 support.
+
+        Example:
+
+            --no-ipv6
+
+        This will turn on IPv6 socket support. This affects wildcard matching
+        when generating a list of sockets.
+
+    --unix-socket=PATH
+        Path of Unix socket. If a socket path is specified, a Unix domain
+        socket is made instead of the usual inet domain socket.
+
+        Not available on Windows.
+
+    --unix-socket-perms=PERMS
+        Octal permissions to use for the Unix domain socket, default is
+        '600'.
+
+    --url-scheme=STR
+        Default wsgi.url_scheme value, default is 'http'.
+
+    --url-prefix=STR
+        The ``SCRIPT_NAME`` WSGI environment value.  Setting this to anything
+        except the empty string will cause the WSGI ``SCRIPT_NAME`` value to be
+        the value passed minus any trailing slashes you add, and it will cause
+        the ``PATH_INFO`` of any request which is prefixed with this value to
+        be stripped of the prefix.  Default is the empty string.
+
+    --ident=STR
+        Server identity used in the 'Server' header in responses. Default
+        is 'waitress'.
+
+Tuning options:
+
+    --threads=INT
+        Number of threads used to process application logic, default is 4.
+
+    --backlog=INT
+        Connection backlog for the server. Default is 1024.
+
+    --recv-bytes=INT
+        Number of bytes to request when calling socket.recv(). Default is
+        8192.
+
+    --send-bytes=INT
+        Number of bytes to send to socket.send(). Default is 18000.
+        Multiples of 9000 should avoid partly-filled TCP packets.
+
+    --outbuf-overflow=INT
+        A temporary file should be created if the pending output is larger
+        than this. Default is 1048576 (1MB).
+
+    --outbuf-high-watermark=INT
+        The app_iter will pause when pending output is larger than this value
+        and will resume once enough data is written to the socket to fall below
+        this threshold. Default is 16777216 (16MB).
+
+    --inbuf-overflow=INT
+        A temporary file should be created if the pending input is larger
+        than this. Default is 524288 (512KB).
+
+    --connection-limit=INT
+        Stop creating new channels if too many are already active.
+        Default is 100.
+
+    --cleanup-interval=INT
+        Minimum seconds between cleaning up inactive channels. Default
+        is 30. See '--channel-timeout'.
+
+    --channel-timeout=INT
+        Maximum number of seconds to leave inactive connections open.
+        Default is 120. 'Inactive' is defined as 'has received no data
+        from the client and has sent no data to the client'.
+
+    --[no-]log-socket-errors
+        Toggle whether premature client disconnect tracebacks ought to be
+        logged. On by default.
+
+    --max-request-header-size=INT
+        Maximum size of all request headers combined. Default is 262144
+        (256KB).
+
+    --max-request-body-size=INT
+        Maximum size of request body. Default is 1073741824 (1GB).
+
+    --[no-]expose-tracebacks
+        Toggle whether to expose tracebacks of unhandled exceptions to the
+        client. Off by default.
+
+    --asyncore-loop-timeout=INT
+        The timeout value in seconds passed to asyncore.loop(). Default is 1.
+
+    --asyncore-use-poll
+        The use_poll argument passed to ``asyncore.loop()``. Helps overcome
+        open file descriptors limit. Default is False.
+
+    --channel-request-lookahead=INT
+        Allows channels to stay readable and buffer more requests up to the
+        given maximum even if a request is already being processed. This allows
+        detecting if a client closed the connection while its request is being
+        processed. Default is 0.
+
+
+There was an exception (ModuleNotFoundError) importing your module.
+
+It had these arguments: 
+1. No module named 'pandas'
+
+INFO:waitress:Serving on http://0.0.0.0:5000
+INFO:waitress:Serving on http://0.0.0.0:5000

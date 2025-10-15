@@ -1,0 +1,170 @@
+2025-04-08 11:59:14,849 DEBUG - Starting WinSW in console mode
+2025-04-08 11:59:14,880 INFO  - Uninstalling service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-08 11:59:14,886 INFO  - Service 'AVS Meldeschein Management System (AVSMeldescheinService)' was uninstalled successfully.
+2025-04-08 11:59:15,222 DEBUG - Starting WinSW in console mode
+2025-04-08 11:59:15,254 INFO  - Installing service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-08 11:59:15,290 INFO  - Service 'AVS Meldeschein Management System (AVSMeldescheinService)' was installed successfully.
+2025-04-08 12:00:08,401 DEBUG - Starting WinSW in console mode
+2025-04-08 12:00:08,436 INFO  - Starting service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-08 12:00:08,757 DEBUG - Starting WinSW in service mode
+2025-04-08 12:00:08,789 INFO  - Service 'AVS Meldeschein Management System (AVSMeldescheinService)' started successfully.
+2025-04-08 12:00:08,900 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-08 12:00:08,933 INFO  - Started process 5360
+2025-04-08 12:00:08,949 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-08 17:02:52,246 DEBUG - Starting WinSW in service mode
+2025-04-08 17:02:52,397 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-08 17:02:52,433 INFO  - Started process 12588
+2025-04-08 17:02:52,450 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 15:37:58,625 DEBUG - Starting WinSW in service mode
+2025-04-09 15:37:58,760 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 15:37:58,798 INFO  - Started process 12848
+2025-04-09 15:37:58,813 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 17:02:20,058 DEBUG - Starting WinSW in service mode
+2025-04-09 17:02:20,223 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 17:02:20,265 INFO  - Started process 22280
+2025-04-09 17:02:20,283 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 17:21:36,881 DEBUG - Starting WinSW in service mode
+2025-04-09 17:21:37,025 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 17:21:37,066 INFO  - Started process 2000
+2025-04-09 17:21:37,085 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 17:38:32,472 DEBUG - Starting WinSW in service mode
+2025-04-09 17:38:32,627 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 17:38:32,656 INFO  - Started process 18704
+2025-04-09 17:38:32,672 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 21:31:53,866 DEBUG - Starting WinSW in service mode
+2025-04-09 21:31:54,035 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 21:31:54,066 INFO  - Started process 19948
+2025-04-09 21:31:54,082 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 22:34:47,505 DEBUG - Starting WinSW in service mode
+2025-04-09 22:34:47,664 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 22:34:47,695 INFO  - Started process 16692
+2025-04-09 22:34:47,713 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 23:10:28,738 DEBUG - Starting WinSW in service mode
+2025-04-09 23:10:28,956 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 23:10:29,001 INFO  - Started process 15756
+2025-04-09 23:10:29,022 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 23:17:52,741 DEBUG - Starting WinSW in service mode
+2025-04-09 23:17:52,964 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 23:17:53,013 INFO  - Started process 20764
+2025-04-09 23:17:53,035 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 23:21:47,528 DEBUG - Starting WinSW in console mode
+2025-04-09 23:22:00,471 DEBUG - Starting WinSW in console mode
+2025-04-09 23:22:00,526 INFO  - Stopping service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-09 23:22:00,543 INFO  - Service 'AVS Meldeschein Management System (AVSMeldescheinService)' stopped successfully.
+2025-04-09 23:22:00,546 INFO  - Stopping AVSMeldescheinService
+2025-04-09 23:22:00,596 INFO  - Started process 12776
+2025-04-09 23:22:00,598 DEBUG - WaitForProcessToExit 20764+12776
+2025-04-09 23:23:10,639 INFO  - Finished AVSMeldescheinService
+2025-04-09 23:32:16,660 DEBUG - Starting WinSW in service mode
+2025-04-09 23:32:16,865 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 23:32:16,903 INFO  - Started process 19468
+2025-04-09 23:32:16,924 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 23:32:27,462 DEBUG - Starting WinSW in service mode
+2025-04-09 23:32:27,645 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 23:32:27,677 INFO  - Started process 3708
+2025-04-09 23:32:27,697 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 23:32:48,218 DEBUG - Starting WinSW in service mode
+2025-04-09 23:32:48,400 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 23:32:48,432 INFO  - Started process 4972
+2025-04-09 23:32:48,450 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 23:33:19,046 DEBUG - Starting WinSW in service mode
+2025-04-09 23:33:19,246 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 23:33:19,282 INFO  - Started process 1136
+2025-04-09 23:33:19,304 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 23:33:50,147 DEBUG - Starting WinSW in service mode
+2025-04-09 23:33:50,415 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 23:33:50,466 ERROR - Failed to start service.
+System.ComponentModel.Win32Exception (2): An error occurred trying to start process 'C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe' with working directory 'C:\Services\AVSMeldeschein\nummern_tracker'. Das System kann die angegebene Datei nicht finden.
+   at System.Diagnostics.Process.StartWithCreateProcess(ProcessStartInfo )
+   at System.Diagnostics.Process.StartCore(ProcessStartInfo )
+   at System.Diagnostics.Process.Start()
+   at WinSW.Util.ProcessHelper.StartProcessAndCallbackForExit(Process processToStart, String executable, String arguments, Dictionary`2 envVars, String workingDirectory, Nullable`1 priority, ProcessCompletionCallback callback, LogHandler logHandler, Boolean hideWindow)
+   at WinSW.WrapperService.StartProcess(Process processToStart, String arguments, String executable, LogHandler logHandler)
+   at WinSW.WrapperService.DoStart()
+   at WinSW.WrapperService.OnStart(String[] args)
+2025-04-09 23:37:30,434 DEBUG - Starting WinSW in console mode
+2025-04-09 23:37:41,196 DEBUG - Starting WinSW in console mode
+2025-04-09 23:37:41,242 INFO  - Installing service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-09 23:37:41,251 ERROR - A service with ID 'AVSMeldescheinService' already exists.
+2025-04-09 23:37:41,255 FATAL - Failed to install the service. Der angegebene Dienst ist bereits vorhanden.
+2025-04-09 23:38:04,489 DEBUG - Starting WinSW in console mode
+2025-04-09 23:38:18,874 DEBUG - Starting WinSW in console mode
+2025-04-09 23:38:18,917 INFO  - Uninstalling service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-09 23:38:18,927 INFO  - Service 'AVS Meldeschein Management System (AVSMeldescheinService)' was uninstalled successfully.
+2025-04-09 23:38:29,893 DEBUG - Starting WinSW in console mode
+2025-04-09 23:38:38,732 DEBUG - Starting WinSW in console mode
+2025-04-09 23:38:38,830 INFO  - Installing service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-09 23:38:38,898 INFO  - Service 'AVS Meldeschein Management System (AVSMeldescheinService)' was installed successfully.
+2025-04-09 23:38:48,907 DEBUG - Starting WinSW in console mode
+2025-04-09 23:39:00,856 DEBUG - Starting WinSW in console mode
+2025-04-09 23:39:00,906 INFO  - Starting service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-09 23:39:01,412 DEBUG - Starting WinSW in service mode
+2025-04-09 23:39:01,463 INFO  - Service 'AVS Meldeschein Management System (AVSMeldescheinService)' started successfully.
+2025-04-09 23:39:01,626 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-09 23:39:01,668 INFO  - Started process 10604
+2025-04-09 23:39:01,689 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-09 23:39:14,555 DEBUG - Starting WinSW in console mode
+2025-04-09 23:39:14,604 FATAL - Unhandled exception
+System.Exception: Unknown command: update
+   at WinSW.Program.Run(String[] argsArray, IServiceConfig config)
+   at WinSW.Program.Main(String[] args)
+2025-04-09 23:39:22,638 DEBUG - Starting WinSW in console mode
+2025-04-09 23:39:31,267 DEBUG - Starting WinSW in console mode
+2025-04-09 23:39:31,323 INFO  - Stopping service 'AVS Meldeschein Management System (AVSMeldescheinService)'...
+2025-04-09 23:39:31,339 INFO  - Stopping AVSMeldescheinService
+2025-04-09 23:39:31,358 INFO  - Started process 3880
+2025-04-09 23:39:31,360 DEBUG - WaitForProcessToExit 10604+3880
+2025-04-09 23:41:16,826 DEBUG - Starting WinSW in console mode
+2025-04-10 09:06:34,976 DEBUG - Starting WinSW in service mode
+2025-04-10 09:06:35,105 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 09:06:35,148 INFO  - Started process 14024
+2025-04-10 09:06:35,160 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 09:15:00,126 DEBUG - Starting WinSW in service mode
+2025-04-10 09:15:00,264 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 09:15:00,290 INFO  - Started process 9480
+2025-04-10 09:15:00,305 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 12:21:04,404 DEBUG - Starting WinSW in service mode
+2025-04-10 12:21:04,658 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 12:21:04,702 INFO  - Started process 2144
+2025-04-10 12:21:04,722 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 12:32:46,409 INFO  - Stopping AVSMeldescheinService
+2025-04-10 12:32:46,422 INFO  - Started process 9984
+2025-04-10 12:32:46,423 DEBUG - WaitForProcessToExit 2144+9984
+2025-04-10 12:38:44,422 DEBUG - Starting WinSW in service mode
+2025-04-10 12:38:44,606 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 12:38:44,650 INFO  - Started process 17348
+2025-04-10 12:38:44,671 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 14:41:52,066 DEBUG - Starting WinSW in service mode
+2025-04-10 14:41:52,241 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 14:41:52,278 INFO  - Started process 13888
+2025-04-10 14:41:52,293 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 15:30:36,465 DEBUG - Starting WinSW in service mode
+2025-04-10 15:30:36,633 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 15:30:36,660 INFO  - Started process 17064
+2025-04-10 15:30:36,675 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 17:13:17,814 DEBUG - Starting WinSW in service mode
+2025-04-10 17:13:18,431 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 17:13:18,566 INFO  - Started process 20464
+2025-04-10 17:13:18,595 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 21:35:35,649 DEBUG - Starting WinSW in service mode
+2025-04-10 21:35:35,802 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 21:35:35,848 INFO  - Started process 3496
+2025-04-10 21:35:35,864 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 22:32:27,720 INFO  - Stopping AVSMeldescheinService
+2025-04-10 22:32:27,731 INFO  - Started process 12440
+2025-04-10 22:32:27,732 DEBUG - WaitForProcessToExit 3496+12440
+2025-04-10 22:39:28,858 DEBUG - Starting WinSW in service mode
+2025-04-10 22:39:29,023 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 22:39:29,055 INFO  - Started process 14960
+2025-04-10 22:39:29,074 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 22:54:54,514 DEBUG - Starting WinSW in service mode
+2025-04-10 22:54:54,664 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 22:54:54,689 INFO  - Started process 19676
+2025-04-10 22:54:54,705 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 22:58:37,543 DEBUG - Starting WinSW in service mode
+2025-04-10 22:58:37,681 INFO  - Starting C:\Services\AVSMeldeschein\nummern_tracker\venv\Scripts\python.exe -m waitress --port=5000 --host=0.0.0.0 app:app
+2025-04-10 22:58:37,709 INFO  - Started process 16700
+2025-04-10 22:58:37,725 DEBUG - Forwarding logs of the process System.Diagnostics.Process (python) to WinSW.SizeBasedRollingLogAppender
+2025-04-10 23:00:32,232 INFO  - Stopping AVSMeldescheinService
+2025-04-10 23:00:32,238 INFO  - Started process 13300
+2025-04-10 23:00:32,239 DEBUG - WaitForProcessToExit 16700+13300

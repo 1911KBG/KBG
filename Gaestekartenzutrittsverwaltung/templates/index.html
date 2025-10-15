@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gästekarten Zutrittskontrolle</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        :root {
+            --primary: #007bff;
+            --primary-dark: #0056b3;
+            --primary-light: #e6f2ff;
+            --success: #28a745;
+            --success-light: #e6f7ed;
+            --danger: #dc3545;
+            --danger-light: #f9ebec;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --orange: #fd7e14;
+            --orange-light: #ffe8d0;
+            --gray: #6c757d;
+            --light-gray: #e9ecef;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--dark), #1a1e21);
+            color: white;
+            line-height: 1.6;
+        }
+        
+        .header {
+            margin-bottom: 15px;
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 12px 12px 0 0;
+        }
+        
+        .app-title {
+            font-size: 28px;
+            margin-bottom: 0;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 0 0 12px 12px;
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            max-width: 160px;
+            height: auto;
+            transition: transform 0.3s;
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            margin-bottom: 30px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .card-header {
+            padding: 18px 20px;
+            font-weight: bold;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+        }
+        
+        .primary-card .card-header {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+        }
+        
+        .secondary-card .card-header {
+            background: linear-gradient(135deg, var(--orange), #e76b00);
+            color: white;
+        }
+        
+        /* Neue Styles für die Tabellenüberschriften */
+        .card-header-text {
+            width: 100%;
+            padding: 12px 15px;
+            background: linear-gradient(135deg, var(--primary-light), #d1e6ff);
+            color: var(--primary-dark);
+            border-radius: 6px;
+            font-weight: 600;
+            margin-left: 5px;
+        }
+        
+        .secondary-card .card-header-text {
+            background: linear-gradient(135deg, #fff0e0, #ffe4c4);
+            color: #d86300;
+        }
+        
+        .card-body {
+            padding: 20px;
+        }
+        
+        .input-wrapper {
+            position: relative;
+            width: 100%;
+        }
+        
+        /* Enhanced input styles */
+        input[type="text"] {
+            width: 100%;
+            padding: 18px 18px 18px 50px;
+            border: 2px solid #eaeaea;
+            border-radius: 12px;
+            font-size: 17px;
+            transition: all 0.3s;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+        
+        input[type="text"]:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25), 0 4px 10px rgba(0, 0, 0, 0.1);
+            outline: none;
+            transform: translateY(-2px);
+        }
+        
+        .input-icon {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #aaa;
+            font-size: 20px;
+            transition: all 0.3s;
+        }
+        
+        input[type="text"]:focus + .input-icon {
+            color: var(--primary);
+        }
+        
+        /* Primary input style */
+        .primary-input input[type="text"] {
+            border-left: 4px solid var(--primary);
+        }
+        
+        .primary-input input[type="text"]:focus {
+            border-left: 4px solid var(--primary);
+            background-color: var(--primary-light);
+        }
+        
+        /* Secondary input style */
+        .secondary-input input[type="text"] {
+            border-left: 4px solid var(--orange);
+        }
+        
+        .secondary-input input[type="text"]:focus {
+            border-left: 4px solid var(--orange);
+            background-color: #fff8f0;
+        }
+        
+        /* Scan animation */
+        @keyframes scanEffect {
+            0% {
+                box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.4);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(0, 123, 255, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(0, 123, 255, 0);
+            }
+        }
+        
+        input[type="text"]:focus {
+            animation: scanEffect 1.5s infinite;
+        }
+        
+        .secondary-input input[type="text"]:focus {
+            animation: scanEffect 1.5s infinite;
+        }
+        
+        .message-container {
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .message {
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            max-width: 80%;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+            transform: translateY(-20px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .message.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .green {
+            background-color: var(--success);
+        }
+        
+        .red {
+            background-color: var(--danger);
+        }
+        
+        .message i {
+            font-size: 20px;
+        }
+        
+        .table-container {
+            margin-top: 15px;
+            overflow-x: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        th, td {
+            padding: 14px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: var(--light-gray);
+            color: var(--dark);
+            font-weight: 600;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        tr:hover {
+            background-color: var(--primary-light);
+        }
+        
+        td {
+            color: var(--dark);
+            border-bottom: 1px solid #eaeaea;
+        }
+        
+        /* Updated section toggle with orange background */
+        .section-toggle {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 20px;
+            background: linear-gradient(135deg, var(--orange), #e76b00);
+            border-radius: 8px;
+            margin-bottom: 20px;
+            transition: background-color 0.3s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .section-toggle:hover {
+            background: linear-gradient(135deg, #ff8c2a, #fd7e14);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+        
+        .section-toggle h2 {
+            font-size: 18px;
+            font-weight: 500;
+            margin: 0;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        }
+        
+        .toggle-icon {
+            transition: transform 0.3s;
+            color: white;
+        }
+        
+        .toggle-icon.rotated {
+            transform: rotate(180deg);
+        }
+        
+        /* Korrigierter CSS-Code - hier war der Fehler */
+        .secondary-section {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out;
+        }
+        
+        .secondary-section.expanded {
+            max-height: 1000px;
+        }
+        
+        .status-column {
+            text-align: center;
+            width: 80px;
+        }
+        
+        .status-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        
+        .status-success {
+            background-color: var(--success-light);
+            color: var(--success);
+        }
+        
+        .status-danger {
+            background-color: var(--danger-light);
+            color: var(--danger);
+        }
+        
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+            padding: 20px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Input label */
+        .input-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #444;
+        }
+        
+        /* Scan hint */
+        .scan-hint {
+            display: block;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+        }
+        
+        /* Header and logo integration improvements */
+        .header-container {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+        
+        .header {
+            margin-bottom: 0;
+            border-radius: 0;
+            background: linear-gradient(135deg, rgba(0, 123, 255, 0.2), rgba(0, 86, 179, 0.2));
+            padding: 25px 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .logo-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // References to DOM elements
+            const firstForm = document.getElementById('firstForm');
+            const firstInput = document.getElementById('firstInput');
+            const secondForm = document.getElementById('secondForm');
+            const secondInput = document.getElementById('secondInput');
+            const thermenTable = document.getElementById('thermenTable');
+            const zweitTable = document.getElementById('zweitTable');
+            const messageContainer = document.querySelector('.message');
+            const sectionToggle = document.getElementById('sectionToggle');
+            const toggleIcon = document.getElementById('toggleIcon');
+            const secondarySection = document.getElementById('secondarySection');
+            
+            // Neue Variablen für die Scansperre
+            let isScanLocked = false;
+            const scanCooldown = 2000; // 2 Sekunden Sperre zwischen Scans
+            
+            // Toggle secondary section
+            sectionToggle.addEventListener('click', function() {
+                secondarySection.classList.toggle('expanded');
+                toggleIcon.classList.toggle('rotated');
+            });
+            
+            // First input field - Thermeneintritt
+            firstInput.addEventListener('keydown', function(event) {
+                if (event.key === 'Enter') {
+                    event.preventDefault();
+                    if (!isScanLocked) {
+                        submitFirstForm();
+                    } else {
+                        showTemporaryMessage('Bitte warten Sie einen Moment, bevor Sie den nächsten Barcode scannen...', 'red');
+                    }
+                }
+            });
+            
+            // Second input field - Zweit-Eintritt
+            secondInput.addEventListener('keydown', function(event) {
+                if (event.key === 'Enter') {
+                    event.preventDefault();
+                    if (!isScanLocked) {
+                        submitSecondForm();
+                    } else {
+                        showTemporaryMessage('Bitte warten Sie einen Moment, bevor Sie den nächsten Barcode scannen...', 'red');
+                    }
+                }
+            });
+            
+            // Function to submit first form
+            function submitFirstForm() {
+                if (firstInput.value.trim() !== '') {
+                    // Sperre aktivieren
+                    lockScanning();
+                    
+                    const formData = new FormData();
+                    formData.append('number', firstInput.value.trim());
+                    formData.append('action', 'save1');
+                    
+                    fetch('/', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(response => response.text())
+                    .then(html => {
+                        updatePage(html);
+                        firstInput.value = '';  // Clear input field
+                        firstInput.focus();     // Return focus to first field
+                    });
+                }
+            }
+            
+            // Function to submit second form
+            function submitSecondForm() {
+                if (secondInput.value.trim() !== '') {
+                    // Sperre aktivieren
+                    lockScanning();
+                    
+                    const formData = new FormData();
+                    formData.append('number2', secondInput.value.trim());
+                    formData.append('action', 'save2');
+                    
+                    fetch('/', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(response => response.text())
+                    .then(html => {
+                        updatePage(html);
+                        secondInput.value = '';  // Clear input field
+                        firstInput.focus();      // Set focus to first field
+                    });
+                }
+            }
+            
+            // Neue Funktion zur Aktivierung der Scansperre
+            function lockScanning() {
+                isScanLocked = true;
+                
+                // Visuelle Rückmeldung für gesperrten Zustand
+                firstInput.style.backgroundColor = '#f8f8f8';
+                secondInput.style.backgroundColor = '#f8f8f8';
+                firstInput.setAttribute('placeholder', 'Gesperrt für 2 Sekunden...');
+                secondInput.setAttribute('placeholder', 'Gesperrt für 2 Sekunden...');
+                
+                // Timer für die Entsperrung
+                setTimeout(() => {
+                    isScanLocked = false;
+                    firstInput.style.backgroundColor = '';
+                    secondInput.style.backgroundColor = '';
+                    firstInput.setAttribute('placeholder', 'Meldescheinnummer für Thermeneintritt');
+                    secondInput.setAttribute('placeholder', 'Meldescheinnummer für zweiten Eintritt');
+                }, scanCooldown);
+            }
+            
+            // Anzeige einer temporären Nachricht
+            function showTemporaryMessage(text, color, duration = 3000) {
+                let icon = '';
+                if (color === 'green') {
+                    icon = '<i class="fas fa-check-circle"></i>';
+                } else if (color === 'red') {
+                    icon = '<i class="fas fa-times-circle"></i>';
+                }
+                
+                messageContainer.className = `message ${color}`;
+                messageContainer.innerHTML = `${icon} ${text}`;
+                messageContainer.classList.add('show');
+                
+                setTimeout(() => {
+                    messageContainer.classList.remove('show');
+                }, duration);
+            }
+            
+            // Function to update page with new data
+            function updatePage(html) {
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(html, 'text/html');
+                
+                // Update message
+                const newMessage = doc.querySelector('.message');
+                if (newMessage) {
+                    // Extract message text
+                    let messageText = newMessage.textContent.trim();
+                    
+                    // Create message with icon
+                    let messageClass = 'message';
+                    let icon = '';
+                    
+                    if (newMessage.classList.contains('green')) {
+                        messageClass += ' green';
+                        icon = '<i class="fas fa-check-circle"></i>';
+                    } else if (newMessage.classList.contains('red')) {
+                        messageClass += ' red';
+                        icon = '<i class="fas fa-times-circle"></i>';
+                    }
+                    
+                    messageContainer.className = messageClass;
+                    messageContainer.innerHTML = `${icon} ${messageText}`;
+                    messageContainer.classList.add('show');
+                    
+                    // Hide after 5 seconds
+                    setTimeout(() => {
+                        messageContainer.classList.remove('show');
+                    }, 5000);
+                }
+                
+                // Get the entries from the new page
+                const newDayEntries = [];
+                const newSecondDayEntries = [];
+                
+                // Extract day entries from the parsed HTML
+                const dayEntriesElements = doc.querySelectorAll('#thermenTable tbody tr');
+                dayEntriesElements.forEach(row => {
+                    const number = row.cells[0].textContent;
+                    const timestamp = row.cells[1].textContent;
+                    newDayEntries.push([number, timestamp]);
+                });
+                
+                // Extract second day entries from the parsed HTML
+                const secondDayEntriesElements = doc.querySelectorAll('#zweitTable tbody tr');
+                secondDayEntriesElements.forEach(row => {
+                    const number = row.cells[0].textContent;
+                    const timestamp = row.cells[1].textContent;
+                    newSecondDayEntries.push([number, timestamp]);
+                });
+                
+                // Update first table (Thermeneintritte)
+                const thermenTableBody = thermenTable.querySelector('tbody');
+                // Clear existing rows
+                while (thermenTableBody.firstChild) {
+                    thermenTableBody.removeChild(thermenTableBody.firstChild);
+                }
+                
+                // Add new rows
+                newDayEntries.forEach(entry => {
+                    const row = document.createElement('tr');
+                    // Number cell
+                    const numberCell = document.createElement('td');
+                    numberCell.textContent = entry[0];
+                    row.appendChild(numberCell);
+                    
+                    // Timestamp cell
+                    const timestampCell = document.createElement('td');
+                    // Format timestamp: replace 'T' with space
+                    const formattedTimestamp = entry[1].replace('T', ' ');
+                    timestampCell.textContent = formattedTimestamp;
+                    row.appendChild(timestampCell);
+                    
+                    // Status cell
+                    const statusCell = document.createElement('td');
+                    statusCell.className = 'status-column';
+                    statusCell.innerHTML = '<span class="status-icon status-success"><i class="fas fa-check"></i></span>';
+                    row.appendChild(statusCell);
+                    
+                    thermenTableBody.appendChild(row);
+                });
+                
+                // Update second table (Zweit-Eintritte)
+                const zweitTableBody = zweitTable.querySelector('tbody');
+                // Clear existing rows
+                while (zweitTableBody.firstChild) {
+                    zweitTableBody.removeChild(zweitTableBody.firstChild);
+                }
+                
+                // Add new rows
+                newSecondDayEntries.forEach(entry => {
+                    const row = document.createElement('tr');
+                    // Number cell
+                    const numberCell = document.createElement('td');
+                    numberCell.textContent = entry[0];
+                    row.appendChild(numberCell);
+                    
+                    // Timestamp cell
+                    const timestampCell = document.createElement('td');
+                    // Format timestamp: replace 'T' with space
+                    const formattedTimestamp = entry[1].replace('T', ' ');
+                    timestampCell.textContent = formattedTimestamp;
+                    row.appendChild(timestampCell);
+                    
+                    // Status cell
+                    const statusCell = document.createElement('td');
+                    statusCell.className = 'status-column';
+                    statusCell.innerHTML = '<span class="status-icon status-success"><i class="fas fa-check"></i></span>';
+                    row.appendChild(statusCell);
+                    
+                    zweitTableBody.appendChild(row);
+                });
+            }
+            
+            // Show message with animation if present
+            if (messageContainer && messageContainer.textContent.trim() !== '') {
+                setTimeout(() => {
+                    messageContainer.classList.add('show');
+                }, 100);
+                
+                setTimeout(() => {
+                    messageContainer.classList.remove('show');
+                }, 5000);
+            }
+            
+            // Set focus to first input field
+            firstInput.focus();
+        });
+    </script>
+</head>
+<body>
+    <div class="header-container">
+        <div class="header">
+            <h1 class="app-title">Gästekarten Zutrittskontrolle</h1>
+        </div>
+        
+        <div class="logo-container">
+            <img src="{{ url_for('static', filename='images/Logo VitaClassica 4C_Weiss.png') }}" alt="VitaClassica Logo" class="logo">
+            <img src="{{ url_for('static', filename='images/Gästekarte-ohne-Konus_Farbe_PNG.png') }}" alt="Gästekarte Logo" class="logo">
+            <img src="{{ url_for('static', filename='images/Konus_Weiss_PNG.png') }}" alt="Konus Logo" class="logo">
+        </div>
+    </div>
+
+    <div class="card primary-card">
+        <div class="card-header">
+            <i class="fas fa-swimming-pool"></i>
+            Thermeneintritt
+        </div>
+        <div class="card-body">
+            <form id="firstForm" method="POST" autocomplete="off" onsubmit="return false;">
+                <label class="input-label">Meldescheinnummer eingeben oder scannen:</label>
+                <div class="input-wrapper primary-input">
+                    <input id="firstInput" type="text" name="number" placeholder="Meldescheinnummer für Thermeneintritt" required autocomplete="off">
+                    <i class="fas fa-barcode input-icon"></i>
+                </div>
+                <span class="scan-hint">Drücken Sie Enter oder scannen Sie den Barcode, um den Eintritt zu registrieren</span>
+            </form>
+        </div>
+    </div>
+
+    <div class="message-container">
+        <div class="message {% if message %}{{ color }} show{% endif %}">
+            {% if message %}
+                {% if color == 'green' %}
+                    <i class="fas fa-check-circle"></i>
+                {% elif color == 'red' %}
+                    <i class="fas fa-times-circle"></i>
+                {% endif %}
+                {{ message }}
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <i class="fas fa-history"></i>
+            <span class="card-header-text">Zuletzt erfasste Meldescheinnummern</span>
+        </div>
+        <div class="card-body">
+            <div class="table-container">
+                <table id="thermenTable">
+                    <thead>
+                        <tr>
+                            <th>Nummer</th>
+                            <th>Zeitpunkt</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for entry in day_entries %}
+                        <tr>
+                            <td>{{ entry[0] }}</td>
+                            <td>{{ entry[1].split('.')[0].replace('T', ' ') }}</td>
+                            <td class="status-column">
+                                <span class="status-icon status-success">
+                                    <i class="fas fa-check"></i>
+                                </span>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionToggle" class="section-toggle">
+        <h2><i class="fas fa-caravan"></i> Zweiter Eintritt (nur Wohnmobilisten)</h2>
+        <span id="toggleIcon" class="toggle-icon">
+            <i class="fas fa-chevron-down"></i>
+        </span>
+    </div>
+
+    <div id="secondarySection" class="secondary-section">
+        <div class="card secondary-card">
+            <div class="card-header">
+                <i class="fas fa-redo"></i>
+                Zweiter Eintritt nach 12 Nächten
+            </div>
+            <div class="card-body">
+                <form id="secondForm" method="POST" autocomplete="off" onsubmit="return false;">
+                    <label class="input-label">Meldescheinnummer eingeben oder scannen:</label>
+                    <div class="input-wrapper secondary-input">
+                        <input id="secondInput" type="text" name="number2" placeholder="Meldescheinnummer für zweiten Eintritt" required autocomplete="off">
+                        <i class="fas fa-barcode input-icon"></i>
+                    </div>
+                    <span class="scan-hint">Drücken Sie Enter oder scannen Sie den Barcode, um den zweiten Eintritt zu registrieren</span>
+                </form>
+            </div>
+        </div>
+
+        <div class="card secondary-card">
+            <div class="card-header">
+                <i class="fas fa-history"></i>
+                <span class="card-header-text">Zuletzt erfasste Meldescheinnummern für den zweiten Eintritt</span>
+            </div>
+            <div class="card-body">
+                <div class="table-container">
+                    <table id="zweitTable">
+                        <thead>
+                            <tr>
+                                <th>Nummer</th>
+                                <th>Zeitpunkt</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for entry in second_day_entries %}
+                            <tr>
+                                <td>{{ entry[0] }}</td>
+                                <td>{{ entry[1].split('.')[0].replace('T', ' ') }}</td>
+                                <td class="status-column">
+                                    <span class="status-icon status-success">
+                                        <i class="fas fa-check"></i>
+                                    </span>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Gästekarten Zutrittskontrolle by Björn Merk | Version 2.3</p>
+    </footer>
+</body>
+</html>

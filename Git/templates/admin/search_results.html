@@ -1,0 +1,61 @@
+{% extends 'admin/base.html' %}
+
+{% block title %}Suchergebnisse{% endblock %}
+
+{% block header_icon %}fa-search{% endblock %}
+{% block header_title %}Suchergebnisse{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="card">
+        <div class="card-header card-header-primary">
+            <i class="fas fa-search"></i> Suchergebnisse für "{{ search_term }}"
+        </div>
+        <div class="card-body">
+            <div class="alert alert-info">
+                <i class="fas fa-info-circle"></i> 
+                {% if count > 0 %}
+                    {{ count }} Ergebnis{% if count != 1 %}se{% endif %} gefunden.
+                {% else %}
+                    Keine Ergebnisse gefunden für "{{ search_term }}".
+                {% endif %}
+            </div>
+            
+            {% if count > 0 %}
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Meldescheinnummer</th>
+                            <th>Zeitstempel</th>
+                            <th>Datenbank</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for result in results %}
+                        <tr>
+                            <td>{{ result.id }}</td>
+                            <td>{{ result.number }}</td>
+                            <td>{{ result.timestamp }}</td>
+                            <td>{{ result.db_name }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% endif %}
+            
+            <div style="margin-top: 20px;">
+                <a href="{{ url_for('admin.search_entries') }}" class="btn btn-secondary">
+                    <i class="fas fa-search"></i> Neue Suche
+                </a>
+                
+                <a href="{{ url_for('admin.database_management') }}" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Zurück zur Datenbankverwaltung
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

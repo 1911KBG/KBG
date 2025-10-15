@@ -1,0 +1,320 @@
+{% extends 'admin/base.html' %}
+
+{% block title %}Statistiken{% endblock %}
+
+{% block header_icon %}fa-chart-bar{% endblock %}
+{% block header_title %}Detaillierte Statistiken{% endblock %}
+
+{% block extra_css %}
+<style>
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .stats-box {
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        padding: 15px;
+        text-align: center;
+    }
+    
+    .stats-title {
+        font-size: 14px;
+        color: var(--gray);
+        margin-bottom: 5px;
+    }
+    
+    .stats-value {
+        font-size: 24px;
+        font-weight: bold;
+        color: var(--dark);
+    }
+    
+    .stats-value.primary {
+        color: var(--primary);
+    }
+    
+    .stats-value.success {
+        color: var(--success);
+    }
+    
+    .stats-value.danger {
+        color: var(--danger);
+    }
+    
+    .stats-box.highlight {
+        background-color: var(--primary-light);
+    }
+    
+    .stats-comparison {
+        display: flex;
+        gap: 10px;
+        font-size: 14px;
+    }
+    
+    .stats-db1 {
+        color: var(--primary);
+    }
+    
+    .stats-db2 {
+        color: var(--orange);
+    }
+    
+    .growth-indicator {
+        font-size: 12px;
+        padding: 3px 6px;
+        border-radius: 4px;
+        margin-left: 5px;
+    }
+    
+    .growth-positive {
+        background-color: var(--success-light);
+        color: var(--success);
+    }
+    
+    .growth-negative {
+        background-color: var(--danger-light);
+        color: var(--danger);
+    }
+    
+    .growth-neutral {
+        background-color: var(--light-gray);
+        color: var(--gray);
+    }
+    
+    .stats-summary {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 30px;
+    }
+    
+    .summary-box {
+        flex: 1;
+        text-align: center;
+        padding: 15px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        margin: 0 10px;
+    }
+    
+    .summary-title {
+        font-size: 16px;
+        color: var(--dark);
+        margin-bottom: 10px;
+    }
+    
+    .summary-value {
+        font-size: 32px;
+        font-weight: bold;
+    }
+    
+    .summary-box.primary {
+        border-top: 4px solid var(--primary);
+    }
+    
+    .summary-box.primary .summary-value {
+        color: var(--primary);
+    }
+    
+    .summary-box.secondary {
+        border-top: 4px solid var(--orange);
+    }
+    
+    .summary-box.secondary .summary-value {
+        color: var(--orange);
+    }
+    
+    .time-period-title {
+        background-color: var(--light-gray);
+        padding: 10px 15px;
+        border-radius: 6px;
+        margin: 30px 0 15px 0;
+        font-weight: 600;
+        color: var(--dark);
+    }
+    
+    @media (max-width: 768px) {
+        .stats-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .stats-summary {
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .summary-box {
+            margin: 0;
+        }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="card">
+        <div class="card-header card-header-primary">
+            <i class="fas fa-chart-bar"></i> Übersicht der Zutritte
+        </div>
+        <div class="card-body">
+            <!-- Zusammenfassung -->
+            <div class="stats-summary">
+                <div class="summary-box primary">
+                    <div class="summary-title">Thermendatenbank (DB1)</div>
+                    <div class="summary-value">{{ stats.total_db1 }}</div>
+                    <div>Gesamt-Einträge</div>
+                </div>
+                
+                <div class="summary-box secondary">
+                    <div class="summary-title">Zweiteintrittsdatenbank (DB2)</div>
+                    <div class="summary-value">{{ stats.total_db2 }}</div>
+                    <div>Gesamt-Einträge</div>
+                </div>
+            </div>
+            
+            <!-- Heutige Statistiken -->
+            <div class="time-period-title">
+                <i class="far fa-calendar-alt"></i> Heutige Statistiken
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stats-box highlight">
+                    <div class="stats-title">Heutige Eintritte (DB1)</div>
+                    <div class="stats-value primary">{{ stats.today_db1 }}</div>
+                    {% if stats.growth_db1 > 0 %}
+                        <span class="growth-indicator growth-positive">
+                            <i class="fas fa-arrow-up"></i> {{ "%.1f"|format(stats.growth_db1) }}% vs. gestern
+                        </span>
+                    {% elif stats.growth_db1 < 0 %}
+                        <span class="growth-indicator growth-negative">
+                            <i class="fas fa-arrow-down"></i> {{ "%.1f"|format(stats.growth_db1|abs) }}% vs. gestern
+                        </span>
+                    {% else %}
+                        <span class="growth-indicator growth-neutral">
+                            <i class="fas fa-equals"></i> Keine Änderung
+                        </span>
+                    {% endif %}
+                </div>
+                
+                <div class="stats-box highlight">
+                    <div class="stats-title">Heutige Zweiteintritte (DB2)</div>
+                    <div class="stats-value success">{{ stats.today_db2 }}</div>
+                    {% if stats.growth_db2 > 0 %}
+                        <span class="growth-indicator growth-positive">
+                            <i class="fas fa-arrow-up"></i> {{ "%.1f"|format(stats.growth_db2) }}% vs. gestern
+                        </span>
+                    {% elif stats.growth_db2 < 0 %}
+                        <span class="growth-indicator growth-negative">
+                            <i class="fas fa-arrow-down"></i> {{ "%.1f"|format(stats.growth_db2|abs) }}% vs. gestern
+                        </span>
+                    {% else %}
+                        <span class="growth-indicator growth-neutral">
+                            <i class="fas fa-equals"></i> Keine Änderung
+                        </span>
+                    {% endif %}
+                </div>
+                
+                <div class="stats-box">
+                    <div class="stats-title">Gestrige Eintritte</div>
+                    <div class="stats-comparison">
+                        <div>
+                            <span class="stats-db1">DB1: {{ stats.yesterday_db1 }}</span>
+                        </div>
+                        <div>
+                            <span class="stats-db2">DB2: {{ stats.yesterday_db2 }}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Wochenstatistiken -->
+            <div class="time-period-title">
+                <i class="fas fa-calendar-week"></i> Wochenstatistiken
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stats-box">
+                    <div class="stats-title">Diese Woche</div>
+                    <div class="stats-comparison">
+                        <div>
+                            <span class="stats-db1">DB1: {{ stats.week_db1 }}</span>
+                        </div>
+                        <div>
+                            <span class="stats-db2">DB2: {{ stats.week_db2 }}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Monatsstatistiken -->
+            <div class="time-period-title">
+                <i class="far fa-calendar"></i> Monatsstatistiken
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stats-box">
+                    <div class="stats-title">Dieser Monat</div>
+                    <div class="stats-comparison">
+                        <div>
+                            <span class="stats-db1">DB1: {{ stats.month_db1 }}</span>
+                        </div>
+                        <div>
+                            <span class="stats-db2">DB2: {{ stats.month_db2 }}</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats-box">
+                    <div class="stats-title">Letzten 30 Tage</div>
+                    <div class="stats-comparison">
+                        <div>
+                            <span class="stats-db1">DB1: {{ stats.last30_db1 }}</span>
+                        </div>
+                        <div>
+                            <span class="stats-db2">DB2: {{ stats.last30_db2 }}</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats-box">
+                    <div class="stats-title">Letzten 90 Tage</div>
+                    <div class="stats-comparison">
+                        <div>
+                            <span class="stats-db1">DB1: {{ stats.last90_db1 }}</span>
+                        </div>
+                        <div>
+                            <span class="stats-db2">DB2: {{ stats.last90_db2 }}</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats-box">
+                    <div class="stats-title">Letzten 365 Tage</div>
+                    <div class="stats-comparison">
+                        <div>
+                            <span class="stats-db1">DB1: {{ stats.last365_db1 }}</span>
+                        </div>
+                        <div>
+                            <span class="stats-db2">DB2: {{ stats.last365_db2 }}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="{{ url_for('admin.dashboard') }}" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Zurück zum Dashboard
+                </a>
+                
+                <a href="{{ url_for('admin.database_management') }}" class="btn btn-primary">
+                    <i class="fas fa-database"></i> Zur Datenbankverwaltung
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

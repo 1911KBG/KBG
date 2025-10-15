@@ -1,0 +1,64 @@
+2025-04-07 14:46:00 - INFO - Neue Nummer in DB1 gespeichert: gfgfg
+2025-04-07 14:53:49 - INFO - Neue Nummer in DB1 gespeichert: zesfdsfd
+2025-04-07 16:07:04 - INFO - Neue Nummer in DB1 gespeichert: sdfsdf
+2025-04-07 16:08:03 - WARNING - Duplikat in DB1 versucht: sdfsdf
+2025-04-07 16:09:20 - WARNING - Duplikat in DB1 versucht: lklökl
+2025-04-07 16:09:31 - INFO - Neue Nummer in DB1 gespeichert: Thomas Wehrle
+2025-04-07 16:47:48 - INFO - Neue Nummer in DB1 gespeichert: tetst
+2025-04-07 16:54:59 - WARNING - Duplikat in DB1 versucht: test
+2025-04-07 16:55:02 - WARNING - Duplikat in DB1 versucht: asdasd
+2025-04-07 16:55:20 - INFO - Neue Nummer in DB1 gespeichert: aqaqaqaq
+2025-04-07 16:59:17 - WARNING - Duplikat in DB1 versucht: sdfsdf
+2025-04-07 16:59:19 - INFO - Neue Nummer in DB1 gespeichert: sadfasdfasdf
+2025-04-07 21:37:27 - INFO - Neue Nummer in DB1 gespeichert: öööö
+2025-04-08 12:01:03 - INFO - Neue Nummer in DB1 gespeichert: ggg
+2025-04-08 13:07:01 - INFO - Neue Nummer in DB1 gespeichert: chris
+2025-04-08 13:07:05 - WARNING - Duplikat in DB1 versucht: chris
+2025-04-08 13:07:18 - INFO - Neue Nummer in DB2 gespeichert: chris
+2025-04-08 13:07:27 - WARNING - Duplikat in DB2 versucht: chris
+2025-04-08 15:43:30 - INFO - Neue Nummer in DB1 gespeichert: dfg
+2025-04-08 16:13:36 - INFO - Neue Nummer in DB1 gespeichert: schild
+2025-04-08 16:13:43 - WARNING - Duplikat in DB1 versucht: schild
+2025-04-09 16:26:08 - INFO - Neue Nummer in DB1 gespeichert: 999
+2025-04-09 16:27:00 - INFO - Neue Nummer in DB1 gespeichert: a
+2025-04-09 16:27:10 - INFO - Neue Nummer in DB2 gespeichert: a
+2025-04-09 16:27:19 - INFO - Neue Nummer in DB1 gespeichert: 12121212121212121212
+2025-04-09 16:27:25 - INFO - Neue Nummer in DB1 gespeichert: 2222222222222222222222222222222222222222
+2025-04-09 16:51:43 - INFO - Neue Nummer in DB1 gespeichert: 2
+2025-04-09 16:51:50 - INFO - Neue Nummer in DB1 gespeichert: m,.m,.m.,m,
+2025-04-09 16:52:12 - INFO - Neue Nummer in DB1 gespeichert: ff
+2025-04-09 16:52:55 - WARNING - Duplikat in DB1 versucht: ggg
+2025-04-09 16:53:01 - INFO - Neue Nummer in DB1 gespeichert: gggg
+2025-04-09 16:58:16 - INFO - Neue Nummer in DB1 gespeichert: test
+2025-04-09 17:01:54 - WARNING - Ungültige Eingabe: h - Ungültige Länge. Erwartet: 22, Tatsächlich: 1
+2025-04-09 17:02:03 - WARNING - Ungültige Eingabe: hhh - Ungültige Länge. Erwartet: 22, Tatsächlich: 3
+2025-04-09 17:02:09 - WARNING - Ungültige Eingabe: hhhh - Ungültige Länge. Erwartet: 22, Tatsächlich: 4
+2025-04-09 17:07:15 - INFO - Neue Nummer in DB1 gespeichert: 11725230018995817160 (Original: 1170225230018995817160)
+2025-04-09 17:07:42 - WARNING - Duplikat in DB1 versucht: 11725230018995817160 (Original: 1170325230018995817160)
+2025-04-09 17:08:11 - WARNING - Duplikat in DB1 versucht: 11725230018995817160 (Original: 1173725230018995817160)
+2025-04-09 17:08:38 - INFO - Neue Nummer in DB2 gespeichert: 11725230018995817160 (Original: 1170425230018995817160)
+2025-04-09 17:21:22 - WARNING - Ungültige Eingabe: hjhj - Ungültige Länge. Erwartet: 22, Tatsächlich: 4
+2025-04-09 17:21:31 - WARNING - Ungültige Eingabe: 89898 - Ungültige Länge. Erwartet: 22, Tatsächlich: 5
+2025-04-09 17:24:21 - INFO - Neue Nummer in DB1 gespeichert: 05425230018990759760 (Original: 0547025230018990759760)
+2025-04-09 17:24:50 - INFO - Neue Nummer in DB1 gespeichert: 09725230018995792760 (Original: 0970425230018995792760)
+2025-04-09 17:25:19 - WARNING - Duplikat in DB1 versucht: 09725230018995792760 (Original: 0970425230018995792760)
+2025-04-09 17:25:30 - INFO - Neue Nummer in DB1 gespeichert: 09825230018995792760 (Original: 0980425230018995792760)
+2025-04-09 17:40:55 - WARNING - Ungültige Eingabe: 09825230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+2025-04-09 17:41:04 - INFO - Neue Nummer in DB1 gespeichert: 230018995792760 (Original: 7709825230018995792760)
+2025-04-09 17:41:27 - WARNING - Duplikat in DB1 versucht: 230018995792760 (Original: 1212125230018995792760)
+2025-04-09 17:47:42 - WARNING - Ungültige Eingabe: 55555230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+2025-04-09 17:47:51 - WARNING - Duplikat in DB1 versucht: 230018995792760 (Original: 5555555230018995792760)
+2025-04-09 17:48:22 - INFO - Neue Nummer in DB1 gespeichert: 230018995792860 (Original: 1111125230018995792860)
+2025-04-09 17:48:42 - WARNING - Ungültiger Barcode: 1110125230018995792660 - Mindestaufenthalt nicht erfüllt (2 Tage, benötigt: 3)
+2025-04-09 17:49:02 - WARNING - Ungültige Eingabe: 11104230018995792840 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+2025-04-09 17:49:17 - INFO - Neue Nummer in DB1 gespeichert: 230018995792840 (Original: 1110425230018995792840)
+2025-04-09 21:49:15 - WARNING - Ungültiger Barcode: 1111127230018795792830 - Keine Berechtigung für Kategorie 30
+2025-04-09 22:02:20 - WARNING - Ungültige Eingabe: 09825230018995792760 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+2025-04-09 22:02:35 - INFO - Neue Nummer in DB1 gespeichert: 230018995792740 (Original: 1109825230018995792740)
+2025-04-09 22:02:58 - INFO - Neue Nummer in DB2 gespeichert: 230018995792740 (Original: 1109825230018995792740)
+2025-04-09 22:39:40 - WARNING - Ungültiger Barcode: 1234525220018995792770 - Ungültiger Barcode: Positionen 9-11 müssen '300' sein, gefunden: 200
+2025-04-09 22:40:14 - WARNING - Ungültiger Barcode: 1234525230118995792750 - Ungültiger Barcode: Positionen 9-11 müssen '300' sein, gefunden: 301
+2025-04-09 22:40:56 - INFO - Neue Nummer in DB1 gespeichert: 230018995892860 (Original: 1233425230018995892860)
+2025-04-09 23:10:32 - WARNING - Ungültige Eingabe: test - Ungültige Länge. Erwartet: 22, Tatsächlich: 4
+2025-04-09 23:10:58 - WARNING - Ungültiger Barcode: 1212225230018995892850 - Ungültige Kategorie: 50
+2025-04-09 23:11:29 - INFO - Neue Nummer in DB1 gespeichert: 230018995842840 (Original: 1212325230018995842840)

@@ -1,0 +1,41 @@
+INFO:waitress:Serving on http://0.0.0.0:5000
+[2025-06-24 10:28:55,594] INFO in app: Neue Nummer in DB1 gespeichert: 230003903659710 (Original: 1700825230003903659710)
+INFO:app:Neue Nummer in DB1 gespeichert: 230003903659710 (Original: 1700825230003903659710)
+[2025-06-24 10:29:02,820] WARNING in app: Ungültige Eingabe: 17008252300039036598 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+WARNING:app:Ungültige Eingabe: 17008252300039036598 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+[2025-06-24 10:29:09,734] INFO in app: Neue Nummer in DB1 gespeichert: 230003903659810 (Original: 1700825230003903659810)
+INFO:app:Neue Nummer in DB1 gespeichert: 230003903659810 (Original: 1700825230003903659810)
+[2025-06-24 10:39:37,307] INFO in app: Neue Nummer in DB1 gespeichert: 230005703705710 (Original: 1731025230005703705710)
+INFO:app:Neue Nummer in DB1 gespeichert: 230005703705710 (Original: 1731025230005703705710)
+[2025-06-24 10:39:40,889] INFO in app: Neue Nummer in DB1 gespeichert: 230005703705610 (Original: 1731025230005703705610)
+INFO:app:Neue Nummer in DB1 gespeichert: 230005703705610 (Original: 1731025230005703705610)
+[2025-06-24 10:42:38,722] INFO in app: Neue Nummer in DB1 gespeichert: 230015203694710 (Original: 1730825230015203694710)
+INFO:app:Neue Nummer in DB1 gespeichert: 230015203694710 (Original: 1730825230015203694710)
+[2025-06-24 10:42:46,646] INFO in app: Neue Nummer in DB1 gespeichert: 230015203694610 (Original: 1730825230015203694610)
+INFO:app:Neue Nummer in DB1 gespeichert: 230015203694610 (Original: 1730825230015203694610)
+[2025-06-24 11:12:48,365] WARNING in app: Ungültige Eingabe: 172052523001 - Ungültige Länge. Erwartet: 22, Tatsächlich: 12
+WARNING:app:Ungültige Eingabe: 172052523001 - Ungültige Länge. Erwartet: 22, Tatsächlich: 12
+[2025-06-24 11:12:51,958] INFO in app: Neue Nummer in DB1 gespeichert: 230018903707760 (Original: 1720525230018903707760)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018903707760 (Original: 1720525230018903707760)
+[2025-06-24 12:26:12,221] INFO in app: Neue Nummer in DB1 gespeichert: 230003103669810 (Original: 1701025230003103669810)
+INFO:app:Neue Nummer in DB1 gespeichert: 230003103669810 (Original: 1701025230003103669810)
+[2025-06-24 16:09:07,748] INFO in app: Neue Nummer in DB1 gespeichert: 230018903753560 (Original: 1740425230018903753560)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018903753560 (Original: 1740425230018903753560)
+[2025-06-24 16:34:26,584] WARNING in app: Ungültige Eingabe: 17515252300098037635 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+WARNING:app:Ungültige Eingabe: 17515252300098037635 - Ungültige Länge. Erwartet: 22, Tatsächlich: 20
+[2025-06-24 16:34:33,643] INFO in app: Neue Nummer in DB1 gespeichert: 230009803763510 (Original: 1751525230009803763510)
+INFO:app:Neue Nummer in DB1 gespeichert: 230009803763510 (Original: 1751525230009803763510)
+[2025-06-24 16:59:33,326] INFO in app: Neue Nummer in DB1 gespeichert: 230018903753460 (Original: 1740425230018903753460)
+INFO:app:Neue Nummer in DB1 gespeichert: 230018903753460 (Original: 1740425230018903753460)
+[2025-06-24 18:11:37,922] INFO in app: Neue Nummer in DB1 gespeichert: 230008503711210 (Original: 1730525230008503711210)
+INFO:app:Neue Nummer in DB1 gespeichert: 230008503711210 (Original: 1730525230008503711210)
+[2025-06-24 18:51:04,259] WARNING in app: Ungültiger Barcode: 1730625230023603717230 - Keine Berechtigung für diese Kategorie bitte Meldeschein prüfen 30
+WARNING:app:Ungültiger Barcode: 1730625230023603717230 - Keine Berechtigung für diese Kategorie bitte Meldeschein prüfen 30
+[2025-06-24 18:51:11,258] INFO in app: Neue Nummer in DB1 gespeichert: 230023603717110 (Original: 1730625230023603717110)
+INFO:app:Neue Nummer in DB1 gespeichert: 230023603717110 (Original: 1730625230023603717110)
+[2025-06-24 19:01:18,806] INFO in app: Neue Nummer in DB1 gespeichert: 230000203612720 (Original: 1681225230000203612720)
+INFO:app:Neue Nummer in DB1 gespeichert: 230000203612720 (Original: 1681225230000203612720)
+[2025-06-24 19:01:23,763] INFO in app: Neue Nummer in DB1 gespeichert: 230000203612840 (Original: 1681225230000203612840)
+INFO:app:Neue Nummer in DB1 gespeichert: 230000203612840 (Original: 1681225230000203612840)
+[2025-06-24 19:01:27,670] WARNING in app: Duplikat in DB1 versucht: 230000203612840 (Original: 1681225230000203612840)
+WARNING:app:Duplikat in DB1 versucht: 230000203612840 (Original: 1681225230000203612840)
